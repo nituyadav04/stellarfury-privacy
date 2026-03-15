@@ -96,7 +96,7 @@ uses Google AdMob which may serve interest-based advertisements to adults. We do
 knowingly collect personal information from children under 13.
 
 If you are a parent or guardian and believe your child has provided personal
-information, please contact us at voidedgestudio@gmail.com and we will take
+information, please contact us at voidedgestudio7@gmail.com and we will take
 steps to remove the information.
 
 ---
